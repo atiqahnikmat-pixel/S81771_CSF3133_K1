@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =================================
+         SIDE NAVIGATION
+    ================================== -->
+
+    <nav class="sidebar">
+
+        <h2 class="logo">MyPortfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#skills">My Skills</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================
+             1. TRANSPARENT IMAGE TEXT
+        ================================== -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-overlay">
+
+                <p class="hero-subtitle">
+                    WELCOME TO MY PERSONAL WEBSITE
+                </p>
+
+                <h1>Hello, I'm a Web Developer</h1>
+
+                <p>
+                    Welcome to my personal portfolio.
+                    Discover my skills, experience and creativity.
+                </p>
+
+                <a href="#about" class="hero-button">
+                    Explore More
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             2. FORM ON IMAGE
+        ================================== -->
+
+        <section id="contact" class="form-section">
+
+            <div class="form-overlay">
+
+                <div class="form-card">
+
+                    <h2>Welcome Back!</h2>
+
+                    <p>
+                        Sign in to explore my portfolio.
+                    </p>
+
+                    <form id="loginForm">
+
+                        <label for="username">
+                            Username
+                        </label>
+
+                        <input
+                            type="text"
+                            id="username"
+                            placeholder="Enter your username"
+                            required
+                        >
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <button type="submit">
+                            Login
+                        </button>
+
+                    </form>
+
+                    <p id="loginMessage"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             ABOUT ME
+        ================================== -->
+
+        <section id="about" class="content-section">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is Atiqah Nikmat.
+                I am a student who is passionate about
+                technology, creativity and web development.
+            </p>
+
+            <p>
+                I enjoy learning new programming skills
+                and creating modern, responsive websites.
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================
+             3. AUTOMATIC SLIDESHOW
+        ================================== -->
+
+        <section id="gallery" class="content-section">
+
+            <h2>My Gallery</h2>
+
+            <p>
+                Explore some beautiful images in my gallery.
+            </p>
+
+            <div class="slideshow-container">
+
+                <img
+                    id="slideImage"
+                    src="images/slide1.jpeg"
+                    alt="Portfolio slideshow image"
+                >
+
+                <div class="slide-caption" id="slideCaption">
+                    Beautiful Moments
+                </div>
+
+                <button
+                    class="slide-btn prev"
+                    onclick="previousSlide()"
+                    aria-label="Previous slide"
+                >
+                    &#10094;
+                </button>
+
+                <button
+                    class="slide-btn next"
+                    onclick="nextSlide()"
+                    aria-label="Next slide"
+                >
+                    &#10095;
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             4. PROFILE CARD
+        ================================== -->
+
+        <section id="profile" class="content-section">
+
+            <h2>My Profile</h2>
+
+            <div class="profile-card">
+
+                <img
+                    src="images/profile.jpg"
+                    alt="My profile picture"
+                >
+
+                <h3>Atiqah Nikmat</h3>
+
+                <p class="profile-title">
+                    Student | Web Developer
+                </p>
+
+                <p>
+                    I am passionate about web design,
+                    programming and digital creativity.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/tiqah_nikmat/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Instagram
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/nur-atiqah-41b06218b/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://github.com/atiqahnikmat-pixel/S81771_CSF3133_K1"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             5. PROGRESS BAR
+        ================================== -->
+
+        <section id="skills" class="content-section">
+
+            <h2>My Skills</h2>
+
+            <p>
+                Here are some of my technical skills
+                and learning progress.
+            </p>
+
+            <div class="skill">
+
+                <div class="skill-info">
+                    <span>HTML</span>
+                    <span>90%</span>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress html-progress"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+                    <span>CSS</span>
+                    <span>80%</span>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress css-progress"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+                    <span>JavaScript</span>
+                    <span>70%</span>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress js-progress"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+                    <span>UI/UX Design</span>
+                    <span>75%</span>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress design-progress"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             6. COLLAPSIBLE SECTION
+        ================================== -->
+
+        <section id="faq" class="content-section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+
+                <button class="faq-question"
+                    onclick="toggleFAQ(0)">
+
+                    Who am I?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        I am a student interested in
+                        technology and web development.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question"
+                    onclick="toggleFAQ(1)">
+
+                    What are my skills?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        My skills include HTML, CSS,
+                        JavaScript and UI/UX design.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question"
+                    onclick="toggleFAQ(2)">
+
+                    What are my interests?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        I enjoy learning programming,
+                        designing websites and exploring
+                        new technologies.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             FOOTER
+        ================================== -->
+
+        <footer>
+
+            <p>
+                &copy; 2026 My Personal Portfolio.
+                All Rights Reserved.
+            </p>
+
+        </footer>
+
+
+    </main>
+
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
