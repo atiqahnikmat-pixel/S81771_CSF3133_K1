@@ -1,0 +1,584 @@
+
+/* =====================================
+   KAMPUSFIT CLUB MEMBERSHIP PAGE
+   EXTERNAL CSS
+===================================== */
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   SIDE NAVIGATION
+===================================== */
+
+.side-nav {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #142d24;
+    padding: 30px 15px;
+    z-index: 1000;
+}
+
+.side-nav h2 {
+    color: #55d68a;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 25px;
+}
+
+.side-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    background-color: #36a76b;
+    padding-left: 25px;
+}
+
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+main {
+    margin-left: 220px;
+}
+
+
+/* =====================================
+   HERO BANNER
+===================================== */
+
+.banner {
+    height: 450px;
+    width: 100%;
+    position: relative;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-text {
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 35px 45px;
+    border-radius: 12px;
+    max-width: 85%;
+}
+
+.banner-text h1 {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.banner-text p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #32a66b;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #247d4f;
+}
+
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: #29945b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #173b2a;
+    margin-top: 8px;
+}
+
+.section-heading p {
+    color: #666;
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about-section {
+    padding: 75px 7%;
+    background-color: white;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    color: #173b2a;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.primary-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 22px;
+    background-color: #29945b;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background-color: #173b2a;
+}
+
+
+/* =====================================
+   COACH PROFILE SECTION
+===================================== */
+
+.coach-section {
+    padding: 75px 7%;
+    background-color: #edf4ef;
+}
+
+.profile-card {
+    max-width: 420px;
+    margin: auto;
+    padding: 35px 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-7px);
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #29945b;
+    margin-bottom: 18px;
+}
+
+.profile-card h3 {
+    font-size: 24px;
+    color: #173b2a;
+}
+
+.profile-card h4 {
+    color: #29945b;
+    font-size: 15px;
+    margin: 8px 0 15px;
+}
+
+.profile-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* SOCIAL MEDIA LINKS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #29945b;
+    border: 1px solid #29945b;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #29945b;
+    color: white;
+}
+
+
+/* CONTACT BUTTON */
+
+.contact-button {
+    display: inline-block;
+    background-color: #173b2a;
+    color: white;
+    text-decoration: none;
+    padding: 11px 35px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #29945b;
+}
+
+
+/* =====================================
+   JOIN SECTION
+===================================== */
+
+.join-section {
+    padding: 75px 7%;
+    background-color: white;
+}
+
+
+/* FORM BACKGROUND IMAGE */
+
+.form-background {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1500&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    padding: 50px 20px;
+    border-radius: 15px;
+}
+
+
+/* FORM CARD */
+
+.form-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background-color: rgba(255, 255, 255, 0.96);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.form-card h3 {
+    color: #173b2a;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+
+/* PROGRESS BAR */
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #173b2a;
+}
+
+.progress-container {
+    width: 100%;
+    height: 15px;
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #29945b;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+
+/* FORM INPUTS */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #29945b;
+    box-shadow: 0 0 5px rgba(41, 148, 91, 0.3);
+}
+
+
+/* PROGRESS MESSAGE */
+
+#progressMessage {
+    text-align: center;
+    color: #29945b;
+    font-weight: bold;
+    margin: 15px 0;
+    min-height: 25px;
+}
+
+
+/* SUBMIT BUTTON */
+
+#submitButton {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #29945b;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submitButton:hover {
+    background-color: #173b2a;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background-color: #142d24;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #55d68a;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+   MEDIA QUERY BELOW 768PX
+===================================== */
+
+@media screen and (max-width: 767px) {
+
+    /* Navigation becomes horizontal */
+
+    .side-nav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        padding: 12px;
+    }
+
+    .side-nav h2 {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .side-nav a {
+        margin: 3px;
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+
+    /* Banner */
+
+    .banner {
+        height: 330px;
+    }
+
+    .banner-text {
+        padding: 25px 15px;
+        width: 90%;
+    }
+
+    .banner-text h1 {
+        font-size: 30px;
+    }
+
+    .banner-text p {
+        font-size: 15px;
+    }
+
+
+    /* About */
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+
+    /* Form */
+
+    .form-background {
+        padding: 25px 12px;
+        background-attachment: scroll;
+    }
+
+    .form-card {
+        padding: 22px 16px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREEN */
+
+@media screen and (max-width: 480px) {
+
+    .banner {
+        height: 280px;
+    }
+
+    .banner-text h1 {
+        font-size: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .social-links {
+        gap: 6px;
+    }
+
+    .social-links a {
+        font-size: 12px;
+        padding: 6px 9px;
+    }
+
+}

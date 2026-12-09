@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+
+<body>
+
+    <!--
+    ERROR IDENTIFICATION FROM ORIGINAL CODE:
+
+    Error 1 (Line 8): Banner position was static.
+    Error 2 (Line 12): Banner background used rgb instead of rgba.
+    Error 3 (Line 39): Slideshow class name was incorrect ("slides").
+    Error 4 (Line 45): Slideshow array index was incorrect.
+    Error 5 (Line 46): setTimeout called the function immediately.
+    Error 6 (Line 51): Join button ID used incorrect uppercase spelling.
+    Error 7 (Line 54): Progress width was missing percentage unit.
+    Error 8 (Line 58): Collapsible selector was missing a dot.
+    Error 9 (Line 61): Assignment operator was used instead of comparison.
+    -->
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <h3>EcoKampus</h3>
+
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- BANNER SECTION -->
+        <section id="home" class="banner">
+
+            <img src="images/banner.jpg"
+                 alt="Students cleaning the beach">
+
+            <div class="banner-text">
+                <h1>EcoKampus Volunteer Day</h1>
+                <p>Small Actions, Big Environmental Changes</p>
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="intro section-box">
+
+            <h2>Join Our Volunteer Community!</h2>
+
+            <p>
+                Be part of our mission to protect the environment.
+                Join EcoKampus Volunteer Day and participate in
+                beach clean-ups, tree planting and recycling
+                activities.
+            </p>
+
+        </section>
+
+
+        <!-- AUTOMATIC SLIDESHOW -->
+       
+        <section id="activities" class="section-box">
+
+            <h2>Our Volunteer Activities</h2>
+
+            <div class="slideshow">
+
+                <div class="slide">
+                    <img src="images/photo1.jpg" alt="Beach clean-up">
+                    <div class="slide-caption">
+                        Beach Clean-up
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/photo2.jpg" alt="Tree planting">
+                    <div class="slide-caption">
+                        Tree Planting
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/photo3.jpg" alt="Recycling booth">
+                    <div class="slide-caption">
+                        Recycling Booth
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- REGISTRATION PROGRESS -->
+        <section id="registration" class="section-box">
+
+            <h2>Volunteer Registration Progress</h2>
+
+            <p>
+                Help us reach our volunteer registration target!
+            </p>
+
+            <div class="progress-container">
+
+                <div class="progress-bar" id="bar"></div>
+
+            </div>
+
+            <p id="progressText" aria-live="polite">
+                0% Registered
+            </p>
+
+            <p id="registrationMessage" aria-live="polite"></p>
+
+            <button id="join" type="button">
+                Join as Volunteer
+            </button>
+
+            <button id="reset" type="button">
+                Reset
+            </button>
+
+        </section>
+
+
+        <!-- FAQ SECTION -->
+        <section id="faq" class="section-box">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <!-- FAQ 1 -->
+            <div class="faq-item">
+
+                <button class="collapsible"
+                        type="button"
+                        aria-expanded="false">
+
+                    Who can join?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="content">
+                    <p>
+                        All UMT students are welcome to join
+                        our volunteer activities.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+
+                <button class="collapsible"
+                        type="button"
+                        aria-expanded="false">
+
+                    What activities are provided?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="content">
+                    <p>
+                        We provide beach clean-up, tree planting
+                        and recycling activities.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+
+                <button class="collapsible"
+                        type="button"
+                        aria-expanded="false">
+
+                    Do I need previous experience?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="content">
+                    <p>
+                        No previous experience is required.
+                        Everyone is welcome to participate.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <h3>EcoKampus Volunteer Day</h3>
+
+            <p>
+                Together, We Make Our Environment Better.
+            </p>
+
+            <p>
+                &copy; 2026 EcoKampus. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+</html>
