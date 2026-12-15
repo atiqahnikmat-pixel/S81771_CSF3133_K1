@@ -1,0 +1,806 @@
+
+/* =========================================
+   FUTURETECH SOLUTIONS
+   MAIN CSS STYLESHEET
+========================================= */
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #263445;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+
+/* NAVIGATION BAR */
+
+.custom-navbar {
+    background-color: #102a43;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand i {
+    color: #36c5e8;
+}
+
+.nav-link {
+    color: #e2e8f0 !important;
+    margin: 0 8px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #36c5e8 !important;
+}
+
+
+/* BUTTONS */
+
+.btn-cyan {
+    background-color: #36c5e8;
+    color: #102a43;
+    font-weight: bold;
+    border: 2px solid #36c5e8;
+    padding: 10px 22px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-cyan:hover {
+    background-color: transparent;
+    color: #36c5e8;
+    border-color: #36c5e8;
+}
+
+.btn-primary-custom {
+    background-color: #1261a0;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: #102a43;
+    color: white;
+}
+
+
+/* HERO SECTION - HOME */
+
+.hero-section {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+    color: white;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(16, 42, 67, 0.98),
+            rgba(18, 97, 160, 0.90)
+        );
+}
+
+.hero-label {
+    display: inline-block;
+    color: #36c5e8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-section h1 span {
+    color: #36c5e8;
+}
+
+.hero-section p {
+    font-size: 17px;
+    color: #dbeafe;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.hero-icon {
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.hero-icon i {
+    color: #36c5e8;
+    font-size: 90px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+}
+
+
+/* GENERAL SECTION */
+
+.section-padding {
+    padding: 85px 0;
+}
+
+.section-label {
+    color: #1683b9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    color: #102a43;
+    font-size: 34px;
+    font-weight: 750;
+    margin: 12px 0 20px;
+    text-align: center;
+}
+
+.section-description {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* HIGHLIGHTS SECTION */
+
+.highlights-section {
+    background-color: #f1f6fa;
+}
+
+.feature-card {
+    height: 100%;
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.06);
+    transition: 0.3s;
+    border-bottom: 4px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: #36c5e8;
+}
+
+.feature-card i {
+    font-size: 45px;
+    color: #1683b9;
+    margin-bottom: 20px;
+}
+
+.feature-card h4 {
+    color: #102a43;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #64748b;
+}
+
+
+/* PAGE HEADER */
+
+.page-header {
+    background:
+        linear-gradient(
+            120deg,
+            #102a43,
+            #1261a0
+        );
+
+    padding: 85px 0;
+    color: white;
+}
+
+.page-header h1 {
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.page-header p {
+    color: #dbeafe;
+    font-size: 17px;
+}
+
+
+/* ABOUT VISUAL */
+
+.about-visual {
+    min-height: 330px;
+    background: linear-gradient(
+        135deg,
+        #102a43,
+        #1683b9
+    );
+    color: white;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.about-visual i {
+    font-size: 95px;
+    color: #36c5e8;
+    margin-bottom: 20px;
+}
+
+.about-visual h3 {
+    font-weight: bold;
+}
+
+.about-visual p {
+    color: #dbeafe;
+}
+
+
+/* VISION AND MISSION */
+
+.info-card {
+    height: 100%;
+    padding: 40px 30px;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.08);
+    text-align: center;
+    border-top: 4px solid #36c5e8;
+}
+
+.info-card i {
+    font-size: 50px;
+    color: #1683b9;
+    margin-bottom: 20px;
+}
+
+.info-card h3 {
+    color: #102a43;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.info-card p {
+    color: #64748b;
+}
+
+
+/* CORE VALUES */
+
+.value-card {
+    height: 100%;
+    padding: 30px 20px;
+    border-radius: 10px;
+    background-color: #f1f6fa;
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    background-color: #e0f5fc;
+    transform: translateY(-5px);
+}
+
+.value-card i {
+    font-size: 42px;
+    color: #1683b9;
+}
+
+.value-card h5 {
+    color: #102a43;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.value-card p {
+    color: #64748b;
+}
+
+
+/* SERVICES CARDS */
+
+.service-card {
+    height: 100%;
+    padding: 30px 22px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.08);
+    transition: 0.3s;
+    border-top: 4px solid #36c5e8;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(16, 42, 67, 0.12);
+}
+
+.service-card > i {
+    font-size: 48px;
+    color: #1683b9;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.service-card h4 {
+    font-size: 20px;
+    color: #102a43;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #64748b;
+    font-size: 14px;
+    min-height: 110px;
+}
+
+.service-link {
+    color: #1683b9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.service-link:hover {
+    color: #102a43;
+}
+
+
+/* HOW WE WORK */
+
+.process-card {
+    height: 100%;
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.process-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #dff6fc;
+    color: #1261a0;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.process-card h4 {
+    color: #102a43;
+    font-weight: bold;
+}
+
+.process-card p {
+    color: #64748b;
+}
+
+
+/* CALL TO ACTION */
+
+.cta-section {
+    background-color: #1261a0;
+    padding: 70px 20px;
+    color: white;
+}
+
+.cta-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    color: #dbeafe;
+    margin-bottom: 25px;
+}
+
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+    margin-top: 35px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.contact-item > i {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e0f5fc;
+    color: #1261a0;
+    border-radius: 50%;
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+.contact-item h6 {
+    color: #102a43;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.contact-item p {
+    color: #64748b;
+    margin: 0;
+}
+
+
+/* CONTACT FORM */
+
+.contact-form-card {
+    padding: 35px;
+    border-radius: 12px;
+    background-color: #f1f6fa;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.07);
+}
+
+.contact-form-card h3 {
+    color: #102a43;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.contact-form-card > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.form-label {
+    color: #102a43;
+    font-weight: 600;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #d5e0e8;
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    border-color: #36c5e8;
+    box-shadow: 0 0 0 0.2rem rgba(54, 197, 232, 0.15);
+}
+
+#formMessage {
+    font-weight: 600;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #102a43;
+    color: white;
+    padding: 35px 0 20px;
+}
+
+.footer h5 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.footer h5 i {
+    color: #36c5e8;
+}
+
+.footer p {
+    color: #dbeafe;
+    margin-top: 10px;
+}
+
+.footer .copyright {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 65px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .hero-section p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-icon {
+        min-height: 180px;
+    }
+
+    .hero-icon i {
+        font-size: 55px;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .page-header {
+        padding: 60px 0;
+    }
+
+    .page-header h1 {
+        font-size: 35px;
+    }
+
+    .service-card p {
+        min-height: auto;
+    }
+
+    .contact-form-card {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .hero-section .btn {
+        margin: 5px;
+    }
+
+    .cta-section h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* =====================================
+   FUTURETECH IMAGE DESIGN
+===================================== */
+
+
+/* HOME HERO IMAGE */
+
+.hero-image-wrapper {
+    position: relative;
+    padding: 12px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 22px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+.hero-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    display: block;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    padding: 15px 18px;
+    background: rgba(16,42,67,0.9);
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    backdrop-filter: blur(5px);
+}
+
+.image-caption i {
+    color: #36c5e8;
+    margin-right: 8px;
+}
+
+
+/* ABOUT IMAGE */
+
+.about-image-wrapper {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(16,42,67,0.15);
+}
+
+.about-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.about-image-wrapper:hover .about-image {
+    transform: scale(1.04);
+}
+
+.about-image-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(16,42,67,0.95)
+    );
+}
+
+.about-image-label h4 {
+    font-weight: bold;
+}
+
+.about-image-label p {
+    margin-bottom: 0;
+    color: #dbeafe;
+}
+
+
+/* SERVICES IMAGE CARDS */
+
+.image-service-card {
+    padding: 0;
+    overflow: hidden;
+    border: none;
+    background: white;
+}
+
+.image-service-card > img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.image-service-card:hover > img {
+    transform: scale(1.06);
+}
+
+.service-content {
+    padding: 22px 20px 25px;
+}
+
+.service-content > i {
+    font-size: 35px;
+    color: #1683b9;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.service-content h4 {
+    font-size: 19px;
+    color: #102a43;
+    font-weight: bold;
+}
+
+.service-content p {
+    color: #64748b;
+    font-size: 14px;
+    min-height: 100px;
+    margin-bottom: 15px;
+}
+
+
+/* CONTACT OFFICE IMAGE */
+
+.contact-image-wrapper {
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 20px 0 30px;
+    box-shadow: 0 8px 20px rgba(16,42,67,0.12);
+}
+
+.contact-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.contact-image:hover {
+    transform: scale(1.04);
+}
+
+
+/* IMAGE RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .hero-image {
+        height: 320px;
+    }
+
+    .about-image {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .hero-image {
+        height: 260px;
+    }
+
+    .about-image {
+        height: 280px;
+    }
+
+    .image-service-card > img {
+        height: 220px;
+    }
+
+    .contact-image {
+        height: 200px;
+    }
+
+}
