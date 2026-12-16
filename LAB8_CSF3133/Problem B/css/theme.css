@@ -1,0 +1,662 @@
+
+/* ==========================================
+   TECHZONE GADGET STORE
+   CUSTOM BOOTSTRAP THEME
+========================================== */
+
+
+/* ==========================================
+   1. ROOT VARIABLES
+========================================== */
+
+:root {
+
+    --brand-orange: #FF5722;
+
+    --brand-dark: #212529;
+
+    --brand-light: #f8f9fa;
+
+    --brand-white: #ffffff;
+
+    --bs-primary: #FF5722;
+
+    --bs-primary-rgb: 255, 87, 34;
+
+    --bs-body-color: #333333;
+
+    --bs-body-font-family: 'Poppins', Arial, sans-serif;
+
+    --bs-link-color: #FF5722;
+
+    --bs-link-hover-color: #d84315;
+
+}
+
+
+/* ==========================================
+   2. GENERAL SETTINGS
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+p {
+    line-height: 1.6;
+    color: #666666;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* ==========================================
+   3. NAVIGATION BAR
+========================================== */
+
+.custom-navbar {
+    background-color: #212529;
+    padding: 14px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white !important;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.brand-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background-color: #FF5722;
+    color: white;
+    font-size: 15px;
+    font-weight: 800;
+    border-radius: 8px;
+}
+
+.custom-navbar .nav-link {
+    color: #e5e5e5 !important;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 14px !important;
+    transition: 0.3s;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #FF5722 !important;
+}
+
+
+/* ==========================================
+   4. CUSTOM BUTTON
+========================================== */
+
+.btn-brand {
+    background-color: #FF5722;
+    border: 2px solid #FF5722;
+    color: white;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+}
+
+.btn-brand:hover {
+    background-color: #d84315;
+    border-color: #d84315;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-brand:focus-visible {
+    outline: 3px solid rgba(255, 87, 34, 0.3);
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   5. CART NAVIGATION BUTTON
+========================================== */
+
+.cart-button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.cart-badge {
+    background-color: #212529;
+    color: #ffffff;
+    border-radius: 50%;
+    min-width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+}
+
+
+/* ==========================================
+   6. HERO HEADER
+========================================== */
+
+.hero-section {
+    min-height: 540px;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 90px 0;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #FF7043;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    color: white;
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+.hero-section h1 span {
+    color: #FF5722;
+}
+
+.hero-section p {
+    color: #eeeeee;
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   7. PRODUCTS SECTION
+========================================== */
+
+.products-section {
+    padding: 85px 0;
+    background-color: #f8f9fa;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading span,
+.section-label {
+    color: #FF5722;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #212529;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* ==========================================
+   8. PRODUCT CARDS
+========================================== */
+
+.product-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+/* PRODUCT IMAGE */
+
+.product-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    background-color: #eeeeee;
+}
+
+.product-image {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.06);
+}
+
+
+/* PRODUCT TAG */
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 6px 12px;
+    background-color: #FF5722;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 4px;
+}
+
+
+/* PRODUCT DETAILS */
+
+.product-card .card-body {
+    padding: 23px;
+}
+
+.product-category {
+    color: #FF5722;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.product-card .card-title {
+    color: #212529;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.product-card .card-text {
+    font-size: 14px;
+    color: #777777;
+    margin-bottom: 0;
+}
+
+
+/* PRODUCT FOOTER */
+
+.product-footer {
+    background-color: white;
+    border-top: 1px solid #eeeeee;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.product-price {
+    color: #FF5722;
+    font-size: 19px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.product-footer .btn {
+    font-size: 12px;
+    padding: 9px 12px;
+    white-space: nowrap;
+}
+
+
+/* ==========================================
+   9. CONTACT SECTION
+========================================== */
+
+.contact-section {
+    padding: 85px 0;
+    background-color: white;
+}
+
+.contact-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.contact-card h2 {
+    color: #212529;
+    margin: 10px 0;
+    font-size: 32px;
+}
+
+.contact-card .form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333333;
+}
+
+.contact-card .form-control {
+    padding: 12px 14px;
+    border-radius: 6px;
+    border-color: #dddddd;
+    font-size: 14px;
+}
+
+.contact-card .form-control:focus {
+    border-color: #FF5722;
+    box-shadow: 0 0 0 0.2rem rgba(255, 87, 34, 0.15);
+}
+
+
+/* ==========================================
+   10. SHOPPING CART MODAL
+========================================== */
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: #212529;
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.cart-item-name {
+    color: #212529;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.cart-item-price {
+    color: #FF5722;
+    font-weight: 700;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.cart-total {
+    color: #FF5722;
+    font-size: 20px;
+}
+
+
+/* ==========================================
+   11. TOAST NOTIFICATION
+========================================== */
+
+.toast {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.toast-header {
+    background-color: #212529;
+    color: white;
+}
+
+.toast-header .btn-close {
+    filter: invert(1);
+}
+
+.toast-icon {
+    color: #FF7043;
+    font-size: 17px;
+}
+
+.toast-body {
+    color: #333333;
+    font-size: 14px;
+    padding: 15px;
+}
+
+
+/* ==========================================
+   12. FOOTER
+========================================== */
+
+.store-footer {
+    background-color: #212529;
+    color: white;
+    padding: 55px 0 20px;
+}
+
+.store-footer h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.store-footer h5 {
+    color: #FF7043;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.store-footer p {
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #bbbbbb;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #FF5722;
+    padding-left: 5px;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.2);
+    margin: 30px 0 20px;
+}
+
+.store-footer .copyright {
+    color: #888888;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   13. RESPONSIVE DESIGN
+========================================== */
+
+
+/* TABLET */
+
+@media screen and (max-width: 991px) {
+
+    .custom-navbar .navbar-collapse {
+        padding-top: 15px;
+    }
+
+    .custom-navbar .nav-link {
+        padding: 10px 0 !important;
+    }
+
+    .hero-section {
+        min-height: 460px;
+    }
+
+    .hero-section h1 {
+        font-size: 45px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 767px) {
+
+    .hero-section {
+        min-height: 400px;
+        padding: 65px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .hero-section p {
+        font-size: 14px;
+    }
+
+    .products-section,
+    .contact-section {
+        padding: 60px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .product-image {
+        height: 250px;
+    }
+
+    .contact-card {
+        padding: 25px 20px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .hero-section {
+        min-height: 350px;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .hero-label {
+        font-size: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+    .product-footer {
+        flex-wrap: wrap;
+    }
+
+    .product-footer .btn {
+        flex: 1;
+    }
+
+    .cart-item {
+        align-items: flex-start;
+    }
+
+}

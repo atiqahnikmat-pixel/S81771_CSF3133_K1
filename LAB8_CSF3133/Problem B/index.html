@@ -1,0 +1,834 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- PAGE SETUP -->
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TechZone Gadget Store</title>
+
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+
+    <!-- BOOTSTRAP 5 CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="css/theme.css">
+
+</head>
+
+<body>
+
+
+<!--
+==================================================
+PART 1: ERROR IDENTIFICATION AND CORRECTION
+==================================================
+
+The following errors were identified from the
+original code provided in the laboratory exercise.
+
+1. store.html, Line 6:
+   rel="stylesheets" changed to rel="stylesheet".
+
+2. store.html, Line 6:
+   Custom CSS was linked before Bootstrap CSS.
+   The correct order is Bootstrap first, custom CSS second.
+
+3. store.html, Line 8:
+   Bootstrap CDN filename ".min.cs" corrected
+   to ".min.css".
+
+4. store.html, Between Lines 4 and 5:
+   Missing viewport meta tag added for responsive design.
+
+5. store.html, Line 9:
+   Bootstrap JavaScript was loaded inside the head.
+   It was moved before the closing body tag.
+
+6. store.html, Line 9:
+   bootstrap.min.js replaced with bootstrap.bundle.min.js
+   to support Bootstrap components.
+
+7. store.html, Line 12:
+   Missing navbar-expand-lg class added.
+
+8. store.html, Lines 14-15:
+   Bootstrap 4 data-toggle and data-target changed
+   to Bootstrap 5 data-bs-toggle and data-bs-target.
+
+9. store.html, Line 26:
+   The row was outside a container.
+   A Bootstrap container was added.
+
+10. store.html, Line 27:
+    col-md-13 is invalid.
+    Replaced with a valid Bootstrap grid column.
+
+11. store.html, Line 30:
+    Hero image was missing alt and img-fluid.
+    Responsive image styling added.
+
+12. store.html, Lines 41, 50 and 59:
+    btn-primary-btn is an invalid Bootstrap class.
+    Replaced with btn btn-brand.
+
+13. store.html, Line 68:
+    form-controls corrected to form-control.
+
+14. store.html, Line 72:
+    Email input type changed from text to email.
+
+15. store.html, Line 65:
+    Contact form extended with proper labels
+    and form validation.
+
+16. theme.css, Line 1:
+    root corrected to :root.
+
+17. theme.css, Line 2:
+    Missing semicolon added after primary colour.
+
+18. theme.css, Line 7:
+    Invalid value "centre" corrected to "center".
+
+19. theme.css, Line 10:
+    Missing semicolon added after margin-bottom.
+
+20. theme.css, Line 13:
+    .card:hovered corrected to .card:hover.
+
+21. theme.css:
+    Additional responsive styles and custom
+    Bootstrap theme variables added.
+
+22. store.html:
+    Product images, cart badge, modal and toast
+    added as required by Part 2.
+
+==================================================
+END OF ERROR IDENTIFICATION
+==================================================
+-->
+
+
+<!-- ==========================================
+     NAVIGATION BAR
+========================================== -->
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+
+    <div class="container">
+
+        <!-- BRAND LOGO -->
+        <a class="navbar-brand fw-bold" href="#home">
+
+            <span class="brand-icon">TZ</span>
+
+            TechZone
+
+        </a>
+
+
+        <!-- MOBILE HAMBURGER BUTTON -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <!-- NAVIGATION LINKS -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#products">
+                        Products
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+                <!-- CART BUTTON -->
+                <li class="nav-item ms-lg-3">
+
+                    <button class="btn btn-brand cart-button"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#cartModal">
+
+                        <i class="bi bi-cart3"></i>
+
+                        My Cart
+
+                        <span class="badge cart-badge"
+                              id="cartCount">
+
+                            0
+
+                        </span>
+
+                    </button>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ==========================================
+     HEADER / HERO SECTION
+========================================== -->
+
+<header id="home" class="hero-section">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                YOUR ONE-STOP GADGET STORE
+            </span>
+
+            <h1>
+                Welcome to <span>TechZone</span>
+            </h1>
+
+            <p>
+                Gadgets for students, at student prices.
+                Discover quality technology products
+                for your everyday needs.
+            </p>
+
+            <a href="#products" class="btn btn-brand btn-lg">
+                Shop Now
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ==========================================
+     MAIN CONTENT
+========================================== -->
+
+<main>
+
+
+<!-- ==========================================
+     PRODUCTS SECTION
+========================================== -->
+
+<section id="products" class="products-section">
+
+    <div class="container">
+
+        <!-- SECTION TITLE -->
+        <div class="section-heading text-center">
+
+            <span>OUR COLLECTION</span>
+
+            <h2>Popular Products</h2>
+
+            <p>
+                Explore our affordable and useful gadgets
+                designed for students.
+            </p>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+
+            <!-- PRODUCT 1: WIRELESS MOUSE -->
+            <div class="col">
+
+                <div class="card product-card h-100">
+
+                    <div class="product-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=85"
+                            class="card-img-top product-image"
+                            alt="Black wireless computer mouse">
+
+                        <span class="product-tag">
+                            Best Seller
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="product-category">
+                            COMPUTER ACCESSORIES
+                        </span>
+
+                        <h3 class="card-title">
+                            Wireless Mouse
+                        </h3>
+
+                        <p class="card-text">
+                            Smooth wireless connectivity,
+                            ergonomic design and comfortable
+                            control for everyday use.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-footer product-footer">
+
+                        <span class="product-price">
+                            RM 39.00
+                        </span>
+
+                        <button
+                            type="button"
+                            class="btn btn-brand add-to-cart"
+                            data-name="Wireless Mouse"
+                            data-price="39.00">
+
+                            <i class="bi bi-cart-plus"></i>
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2: USB-C HUB -->
+            <div class="col">
+
+                <div class="card product-card h-100">
+
+                    <div class="product-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1625948515291-69613efd103f?auto=format&fit=crop&w=800&q=85"
+                            class="card-img-top product-image"
+                            alt="USB-C hub computer accessory">
+
+                        <span class="product-tag">
+                            Popular
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="product-category">
+                            CONNECTIVITY
+                        </span>
+
+                        <h4 class="card-title">
+                            USB-C Hub
+                        </h4>
+
+                        <p class="card-text">
+                            Expand your laptop connectivity
+                            with multiple ports for your
+                            essential devices.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-footer product-footer">
+
+                        <span class="product-price">
+                            RM 89.00
+                        </span>
+
+                        <button
+                            type="button"
+                            class="btn btn-brand add-to-cart"
+                            data-name="USB-C Hub"
+                            data-price="89.00">
+
+                            <i class="bi bi-cart-plus"></i>
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3: LAPTOP STAND -->
+            <div class="col">
+
+                <div class="card product-card h-100">
+
+                    <div class="product-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=85"
+                            class="card-img-top product-image"
+                            alt="Modern laptop stand on desk">
+
+                        <span class="product-tag">
+                            Student Choice
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="product-category">
+                            LAPTOP ACCESSORIES
+                        </span>
+
+                        <h5 class="card-title">
+                            Laptop Stand
+                        </h5>
+
+                        <p class="card-text">
+                            Improve your desk setup with
+                            a practical stand for better
+                            laptop positioning.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-footer product-footer">
+
+                        <span class="product-price">
+                            RM 59.00
+                        </span>
+
+                        <button
+                            type="button"
+                            class="btn btn-brand add-to-cart"
+                            data-name="Laptop Stand"
+                            data-price="59.00">
+
+                            <i class="bi bi-cart-plus"></i>
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     CONTACT SECTION
+========================================== -->
+
+<section id="contact" class="contact-section">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-7">
+
+                <div class="contact-card">
+
+                    <div class="text-center mb-4">
+
+                        <span class="section-label">
+                            GET IN TOUCH
+                        </span>
+
+                        <h2>Contact Us</h2>
+
+                        <p>
+                            Have questions about our products?
+                            Send us a message.
+                        </p>
+
+                    </div>
+
+
+                    <!-- CONTACT FORM -->
+                    <form id="contactForm">
+
+                        <!-- NAME -->
+                        <div class="mb-3">
+
+                            <label for="name" class="form-label">
+                                Name
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="name"
+                                placeholder="Enter your name"
+                                required>
+
+                            <div class="invalid-feedback">
+                                Please enter your name.
+                            </div>
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+                        <div class="mb-3">
+
+                            <label for="email" class="form-label">
+                                Email
+                            </label>
+
+                            <input
+                                type="email"
+                                class="form-control"
+                                id="email"
+                                placeholder="Enter your email"
+                                required>
+
+                            <div class="invalid-feedback">
+                                Please enter a valid email address.
+                            </div>
+
+                        </div>
+
+
+                        <!-- MESSAGE -->
+                        <div class="mb-3">
+
+                            <label for="message" class="form-label">
+                                Message
+                            </label>
+
+                            <textarea
+                                class="form-control"
+                                id="message"
+                                rows="4"
+                                placeholder="Write your message..."
+                                required>
+                            </textarea>
+
+                            <div class="invalid-feedback">
+                                Please enter your message.
+                            </div>
+
+                        </div>
+
+
+                        <!-- SUBMIT -->
+                        <button type="submit"
+                                class="btn btn-brand w-100">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+
+                    <!-- CONTACT SUCCESS MESSAGE -->
+                    <div id="contactSuccess"
+                         class="alert alert-success mt-3 d-none"
+                         role="status">
+
+                        Your message has been submitted successfully!
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ==========================================
+     SHOPPING CART MODAL
+========================================== -->
+
+<div class="modal fade"
+     id="cartModal"
+     tabindex="-1"
+     aria-labelledby="cartModalLabel"
+     aria-hidden="true"
+     role="dialog">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <!-- MODAL HEADER -->
+            <div class="modal-header">
+
+                <h3 class="modal-title" id="cartModalLabel">
+
+                    <i class="bi bi-cart3"></i>
+                    My Shopping Cart
+
+                </h3>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+
+            <!-- MODAL BODY -->
+            <div class="modal-body">
+
+                <div id="cartItems">
+
+                    <p class="text-muted text-center">
+                        Your cart is empty.
+                    </p>
+
+                </div>
+
+
+                <hr>
+
+
+                <!-- TOTAL PRICE -->
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <strong>Total Amount:</strong>
+
+                    <strong class="cart-total" id="cartTotal">
+                        RM 0.00
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- MODAL FOOTER -->
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-outline-secondary"
+                        data-bs-dismiss="modal">
+
+                    Continue Shopping
+
+                </button>
+
+                <button type="button"
+                        class="btn btn-brand"
+                        id="clearCart">
+
+                    Clear Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==========================================
+     TOAST NOTIFICATION
+========================================== -->
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+    <div id="cartToast"
+         class="toast"
+         role="status"
+         aria-live="polite"
+         aria-atomic="true">
+
+        <div class="toast-header">
+
+            <span class="toast-icon me-2">
+                <i class="bi bi-check-circle-fill"></i>
+            </span>
+
+            <strong class="me-auto">
+                TechZone Gadget Store
+            </strong>
+
+            <small>Just now</small>
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="toast"
+                    aria-label="Close">
+            </button>
+
+        </div>
+
+
+        <div class="toast-body" id="toastMessage">
+
+            Product added to cart!
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="store-footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+
+                <h4>
+                    <span class="brand-icon">TZ</span>
+                    TechZone Gadget Store
+                </h4>
+
+                <p>
+                    Your trusted store for affordable
+                    student gadgets and accessories.
+                </p>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <h5>Quick Links</h5>
+
+                <ul class="footer-links">
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#products">Products</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <h5>Contact Information</h5>
+
+                <p>
+                    <i class="bi bi-envelope"></i>
+                    info@techzone.com
+                </p>
+
+                <p>
+                    <i class="bi bi-telephone"></i>
+                    +60 12-345 6789
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <hr class="footer-divider">
+
+
+        <div class="text-center">
+
+            <p class="copyright">
+                &copy; 2026 TechZone Gadget Store.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ==========================================
+     BOOTSTRAP JAVASCRIPT BUNDLE
+========================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- CUSTOM JAVASCRIPT -->
+<script src="js/store.js"></script>
+
+
+</body>
+</html>
