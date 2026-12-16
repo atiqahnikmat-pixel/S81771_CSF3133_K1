@@ -1,0 +1,1646 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+:root {
+
+    --navy: #071426;
+    --dark-blue: #102a43;
+    --blue: #1261a0;
+    --cyan: #36c5e8;
+    --light-cyan: #67e8f9;
+    --light-bg: #f1f6fa;
+    --text: #263445;
+    --muted: #64748b;
+    --white: #ffffff;
+
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    margin: 0;
+    padding: 0;
+
+    font-family: 'Plus Jakarta Sans',
+                 'Segoe UI', Arial, sans-serif;
+
+    color: var(--text);
+    background-color: var(--white);
+    line-height: 1.7;
+
+}
+
+
+img {
+
+    max-width: 100%;
+    display: block;
+
+}
+
+
+.row > * {
+    min-width: 0;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+::selection {
+
+    background: var(--cyan);
+    color: var(--navy);
+
+}
+
+
+/* =========================================
+   2. NAVIGATION
+========================================= */
+
+.custom-navbar {
+
+    background: rgba(7, 20, 38, 0.97);
+
+    padding: 15px 0;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 5px 25px
+        rgba(0, 0, 0, 0.15);
+
+}
+
+
+.navbar-brand {
+
+    font-size: 24px;
+    letter-spacing: 0.5px;
+    color: white !important;
+
+}
+
+
+.navbar-brand i {
+
+    color: var(--cyan);
+    margin-right: 5px;
+
+}
+
+
+.nav-link {
+
+    color: #e2e8f0 !important;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    margin: 0 8px;
+
+    position: relative;
+
+    transition: color 0.3s;
+
+}
+
+
+.nav-link:hover,
+.nav-link.active {
+
+    color: var(--cyan) !important;
+
+}
+
+
+.nav-link::after {
+
+    content: '';
+
+    position: absolute;
+
+    bottom: 0;
+    left: 10px;
+    right: 10px;
+
+    height: 2px;
+
+    background: var(--cyan);
+
+    transform: scaleX(0);
+
+    transition: transform 0.3s;
+
+}
+
+
+.nav-link:hover::after,
+.nav-link.active::after {
+
+    transform: scaleX(1);
+
+}
+
+
+/* =========================================
+   3. BUTTONS
+========================================= */
+
+.btn-cyan {
+
+    background: var(--cyan);
+
+    color: var(--navy);
+
+    font-weight: 700;
+
+    border: 2px solid var(--cyan);
+
+    padding: 11px 23px;
+
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.btn-cyan:hover {
+
+    background: #67e8f9;
+
+    color: var(--navy);
+
+    border-color: #67e8f9;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 0 25px
+        rgba(54, 197, 232, 0.45);
+
+}
+
+
+.btn-primary-custom {
+
+    background: var(--blue);
+
+    color: white;
+
+    border: none;
+
+    padding: 13px 25px;
+
+    font-weight: 600;
+
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.btn-primary-custom:hover {
+
+    background: var(--dark-blue);
+
+    color: white;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px
+        rgba(18, 97, 160, 0.25);
+
+}
+
+
+.btn-outline-light {
+
+    border-radius: 10px;
+
+    padding: 11px 23px;
+
+    font-weight: 600;
+
+}
+
+
+.btn i {
+    margin-left: 5px;
+}
+
+
+/* =========================================
+   4. FUTURISTIC HERO SECTION
+========================================= */
+
+.hero-section,
+.page-header,
+.cta-section {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(54, 197, 232, 0.18),
+            transparent 45%
+        ),
+
+        linear-gradient(
+            135deg,
+            #071426,
+            #102a43 55%,
+            #1261a0
+        );
+
+    color: white;
+
+}
+
+
+.hero-section {
+
+    display: flex;
+
+    align-items: center;
+
+    min-height: 630px;
+
+    padding: 85px 0;
+
+}
+
+
+.hero-section > .container,
+.page-header > .container,
+.cta-section > .container {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.hero-label {
+
+    display: inline-block;
+
+    font-size: 12px;
+
+    color: var(--light-cyan);
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 22px;
+
+}
+
+
+.hero-section h1 {
+
+    font-size: clamp(34px, 4.2vw, 58px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 25px;
+
+    color: white;
+
+}
+
+
+.hero-section h1 span {
+
+    background: linear-gradient(
+        90deg,
+        #36c5e8,
+        #a5f3fc,
+        #36c5e8
+    );
+
+    background-size: 200% auto;
+
+    background-clip: text;
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+    animation: gradientText 5s linear infinite;
+
+}
+
+
+@keyframes gradientText {
+
+    from {
+        background-position: 0% center;
+    }
+
+    to {
+        background-position: 200% center;
+    }
+
+}
+
+
+.hero-section p {
+
+    font-size: 17px;
+
+    color: #dbeafe;
+
+    max-width: 600px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.hero-buttons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+}
+
+
+/* =========================================
+   5. HERO IMAGE
+========================================= */
+
+.hero-image-wrapper {
+
+    width: 100%;
+
+    position: relative;
+
+    padding: 10px;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.2);
+
+    border-radius: 24px;
+
+    background:
+        rgba(255, 255, 255, 0.1);
+
+    box-shadow: 0 20px 45px
+        rgba(0, 0, 0, 0.25);
+
+}
+
+
+.hero-image {
+
+    width: 100%;
+
+    height: 390px;
+
+    object-fit: cover;
+
+    border-radius: 17px;
+
+}
+
+
+.image-caption {
+
+    position: absolute;
+
+    bottom: 23px;
+
+    left: 23px;
+
+    right: 23px;
+
+    padding: 15px;
+
+    background:
+        rgba(7, 20, 38, 0.88);
+
+    backdrop-filter: blur(8px);
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.15);
+
+    color: white;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.image-caption i {
+
+    color: var(--cyan);
+
+    margin-right: 7px;
+
+}
+
+
+/* =========================================
+   6. GENERAL SECTIONS
+========================================= */
+
+.section-padding {
+    padding: 85px 0;
+}
+
+
+.section-label {
+
+    display: inline-block;
+
+    color: #1683b9;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.section-title {
+
+    color: var(--dark-blue);
+
+    font-size: clamp(26px, 3vw, 38px);
+
+    font-weight: 800;
+
+    line-height: 1.3;
+
+    letter-spacing: -0.8px;
+
+    margin: 10px 0 20px;
+
+}
+
+
+.section-description {
+
+    max-width: 750px;
+
+    margin: 0 auto 30px;
+
+    color: var(--muted);
+
+    font-size: 16px;
+
+}
+
+
+.highlights-section {
+
+    background: var(--light-bg);
+
+}
+
+
+/* =========================================
+   7. GENERAL CARD DESIGN
+========================================= */
+
+.feature-card,
+.info-card,
+.value-card,
+.service-card,
+.process-card,
+.contact-form-card {
+
+    height: 100%;
+
+    background: white;
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px
+        rgba(16, 42, 67, 0.07);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+
+}
+
+
+.feature-card,
+.info-card,
+.value-card,
+.process-card {
+
+    text-align: center;
+
+    padding: 35px 25px;
+
+}
+
+
+.feature-card h4,
+.info-card h3,
+.value-card h5,
+.process-card h4,
+.service-card h4 {
+
+    color: var(--dark-blue);
+
+    font-weight: 800;
+
+    margin: 15px 0;
+
+}
+
+
+.feature-card p,
+.info-card p,
+.value-card p,
+.process-card p,
+.service-card p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    margin-bottom: 0;
+
+}
+
+
+.card-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #e0f7ff,
+        #edf6ff
+    );
+
+    color: #1683b9;
+
+    border-radius: 18px;
+
+    font-size: 32px;
+
+    margin-bottom: 12px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+/* =========================================
+   8. GLOWING CARDS EFFECT
+========================================= */
+
+.tech-glow::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background: radial-gradient(
+
+        circle 200px at
+
+        var(--card-x, 50%)
+        var(--card-y, 50%),
+
+        rgba(54, 197, 232, 0.25),
+
+        transparent 100%
+
+    );
+
+    opacity: 0;
+
+    transition: opacity 0.3s ease;
+
+}
+
+
+@media (hover: hover) and (pointer: fine) {
+
+    .tech-glow:hover {
+
+        transform: translateY(-8px);
+
+        border-color: var(--cyan);
+
+        box-shadow:
+
+            0 15px 35px
+            rgba(18, 97, 160, 0.14),
+
+            0 0 25px
+            rgba(54, 197, 232, 0.28);
+
+    }
+
+
+    .tech-glow:hover::before {
+
+        opacity: 1;
+
+    }
+
+
+    .tech-glow:hover .card-icon {
+
+        color: white;
+
+        background: var(--blue);
+
+        box-shadow: 0 0 20px
+            rgba(54, 197, 232, 0.5);
+
+    }
+
+}
+
+
+/* =========================================
+   9. CONTENT IMAGES
+========================================= */
+
+.content-image {
+
+    width: 100%;
+
+    height: 370px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 12px 30px
+        rgba(16, 42, 67, 0.14);
+
+}
+
+
+/* =========================================
+   10. PAGE HEADER
+========================================= */
+
+.page-header {
+
+    padding: 100px 0;
+
+}
+
+
+.page-header h1 {
+
+    color: white;
+
+    font-size: clamp(36px, 5vw, 55px);
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.page-header p {
+
+    color: #dbeafe;
+
+    font-size: 17px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =========================================
+   11. ABOUT PAGE
+========================================= */
+
+.about-image-wrapper {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px
+        rgba(16, 42, 67, 0.15);
+
+}
+
+
+.about-image {
+
+    width: 100%;
+
+    height: 410px;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+
+}
+
+
+.about-image-wrapper:hover .about-image {
+
+    transform: scale(1.05);
+
+}
+
+
+.about-image-label {
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    right: 0;
+
+    padding: 30px;
+
+    color: white;
+
+    background: linear-gradient(
+
+        transparent,
+
+        rgba(7, 20, 38, 0.95)
+
+    );
+
+}
+
+
+.about-image-label h4 {
+
+    color: white;
+
+    font-weight: 800;
+
+}
+
+
+.about-image-label p {
+
+    color: #dbeafe;
+
+    margin: 0;
+
+}
+
+
+.info-card {
+
+    border-top: 4px solid var(--cyan);
+
+}
+
+
+.value-card {
+
+    background: #f8fbff;
+
+}
+
+
+/* =========================================
+   12. SERVICE CARDS
+========================================= */
+
+.service-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.service-card > img {
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    flex-shrink: 0;
+
+    transition: transform 0.4s;
+
+}
+
+
+.service-card:hover > img {
+
+    transform: scale(1.04);
+
+}
+
+
+.service-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 23px 20px;
+
+}
+
+
+.service-content .card-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    font-size: 26px;
+
+    border-radius: 14px;
+
+}
+
+
+.service-content h4 {
+
+    font-size: 19px;
+
+}
+
+
+.service-content p {
+
+    flex: 1;
+
+    margin-bottom: 20px;
+
+}
+
+
+.service-link {
+
+    color: #1683b9;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    margin-top: auto;
+
+}
+
+
+.service-link:hover {
+
+    color: var(--dark-blue);
+
+}
+
+
+.service-link i {
+
+    margin-left: 4px;
+
+}
+
+
+/* =========================================
+   13. PROCESS CARDS
+========================================= */
+
+.process-number {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 65px;
+
+    height: 65px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #1261a0,
+        #36c5e8
+    );
+
+    color: white;
+
+    font-size: 22px;
+
+    font-weight: 800;
+
+    margin-bottom: 15px;
+
+    box-shadow: 0 5px 20px
+        rgba(54, 197, 232, 0.25);
+
+}
+
+
+/* =========================================
+   14. CONTACT PAGE
+========================================= */
+
+.contact-image-wrapper {
+
+    margin: 25px 0;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px
+        rgba(16, 42, 67, 0.12);
+
+}
+
+
+.contact-image {
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    transition: transform 0.4s;
+
+}
+
+
+.contact-image:hover {
+
+    transform: scale(1.04);
+
+}
+
+
+.contact-info {
+
+    margin-top: 30px;
+
+}
+
+
+.contact-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.contact-item > i {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 52px;
+
+    height: 52px;
+
+    background: #e0f5fc;
+
+    color: var(--blue);
+
+    border-radius: 15px;
+
+    font-size: 22px;
+
+}
+
+
+.contact-item h6 {
+
+    color: var(--dark-blue);
+
+    font-weight: 800;
+
+    margin-bottom: 4px;
+
+}
+
+
+.contact-item p {
+
+    color: var(--muted);
+
+    margin: 0;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* =========================================
+   15. CONTACT FORM
+========================================= */
+
+.contact-form-card {
+
+    height: auto;
+
+    padding: 40px;
+
+    background: #f8fbff;
+
+}
+
+
+.contact-form-card h3 {
+
+    color: var(--dark-blue);
+
+    font-weight: 800;
+
+}
+
+
+.contact-form-card > p {
+
+    color: var(--muted);
+
+    margin-bottom: 30px;
+
+}
+
+
+.form-label {
+
+    color: var(--dark-blue);
+
+    font-weight: 700;
+
+    font-size: 14px;
+
+}
+
+
+.form-control {
+
+    padding: 13px 15px;
+
+    border: 1px solid #d5e0e8;
+
+    border-radius: 10px;
+
+    background: white;
+
+    font-size: 14px;
+
+}
+
+
+.form-control:focus {
+
+    border-color: var(--cyan);
+
+    background: white;
+
+    box-shadow: 0 0 0 4px
+        rgba(54, 197, 232, 0.15);
+
+}
+
+
+textarea.form-control {
+
+    resize: vertical;
+
+}
+
+
+#formMessage {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================
+   16. CALL TO ACTION
+========================================= */
+
+.cta-section {
+
+    padding: 80px 20px;
+
+}
+
+
+.cta-section h2 {
+
+    font-size: clamp(26px, 3vw, 36px);
+
+    font-weight: 800;
+
+    color: white;
+
+    margin-bottom: 15px;
+
+}
+
+
+.cta-section p {
+
+    color: #dbeafe;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* =========================================
+   17. FOOTER
+========================================= */
+
+.footer {
+
+    background: var(--navy);
+
+    color: white;
+
+    padding: 40px 0 22px;
+
+    border-top: 1px solid
+        rgba(54, 197, 232, 0.15);
+
+}
+
+
+.footer h5 {
+
+    color: white;
+
+    font-size: 22px;
+
+    font-weight: 800;
+
+}
+
+
+.footer h5 i {
+
+    color: var(--cyan);
+
+}
+
+
+.footer p {
+
+    color: #dbeafe;
+
+    font-size: 14px;
+
+}
+
+
+.footer-links {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 24px;
+
+    margin: 20px 0;
+
+}
+
+
+.footer-links a {
+
+    color: #dbeafe;
+
+    font-size: 14px;
+
+    transition: color 0.3s;
+
+}
+
+
+.footer-links a:hover {
+
+    color: var(--cyan);
+
+}
+
+
+.footer .copyright {
+
+    color: #94a3b8;
+
+    font-size: 12px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =========================================
+   18. PARTICLE NETWORK
+========================================= */
+
+.tech-particles {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    pointer-events: none;
+
+    z-index: 0;
+
+}
+
+
+/* =========================================
+   19. MOUSE SPOTLIGHT
+========================================= */
+
+.tech-spotlight {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 10;
+
+    pointer-events: none;
+
+    background: radial-gradient(
+
+        circle 240px at
+
+        var(--mouse-x, -500px)
+        var(--mouse-y, -500px),
+
+        rgba(54, 197, 232, 0.12),
+
+        transparent 100%
+
+    );
+
+}
+
+
+/* =========================================
+   20. SCROLL REVEAL
+========================================= */
+
+.tech-reveal {
+
+    opacity: 0;
+
+    translate: 0 25px;
+
+    transition:
+
+        opacity 0.7s ease,
+
+        translate 0.7s ease,
+
+        transform 0.35s ease,
+
+        box-shadow 0.35s ease;
+
+    transition-delay:
+        var(--reveal-delay, 0ms);
+
+}
+
+
+.tech-reveal.is-visible,
+.tech-reveal:focus-within {
+
+    opacity: 1;
+
+    translate: 0 0;
+
+}
+
+
+/* =========================================
+   21. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+
+        min-height: auto;
+
+        padding: 65px 0;
+
+        text-align: center;
+
+    }
+
+
+    .hero-section p {
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content: center;
+
+    }
+
+
+    .hero-image {
+
+        height: 340px;
+
+    }
+
+
+    .navbar-collapse {
+
+        padding-top: 20px;
+
+    }
+
+
+    .navbar-collapse .btn-cyan {
+
+        margin-top: 12px;
+
+    }
+
+
+    .about-image {
+
+        height: 350px;
+
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .section-padding {
+
+        padding: 60px 0;
+
+    }
+
+
+    .hero-section h1 {
+
+        font-size: 38px;
+
+        letter-spacing: -0.7px;
+
+    }
+
+
+    .hero-image,
+    .about-image,
+    .content-image {
+
+        height: 280px;
+
+    }
+
+
+    .page-header {
+
+        padding: 65px 0;
+
+    }
+
+
+    .contact-form-card {
+
+        padding: 25px;
+
+    }
+
+
+    .section-title {
+
+        font-size: 28px;
+
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .hero-section {
+
+        padding: 45px 0;
+
+    }
+
+
+    .hero-section h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    .hero-image,
+    .about-image,
+    .content-image {
+
+        height: 230px;
+
+    }
+
+
+    .hero-buttons .btn {
+
+        width: 100%;
+
+    }
+
+
+    .service-card > img {
+
+        height: 220px;
+
+    }
+
+
+    .contact-image {
+
+        height: 200px;
+
+    }
+
+
+    .section-padding {
+
+        padding: 45px 0;
+
+    }
+
+
+    .footer-links {
+
+        gap: 15px;
+
+    }
+
+}
+
+
+/* =========================================
+   22. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+
+    *,
+    *::before,
+    *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+
+    .tech-reveal {
+
+        opacity: 1;
+
+        translate: none;
+
+    }
+
+
+    .tech-particles,
+    .tech-spotlight {
+
+        display: none;
+
+    }
+
+
+    .tech-glow:hover {
+
+        transform: none;
+
+    }
+
+}
