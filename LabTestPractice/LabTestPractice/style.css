@@ -1,0 +1,191 @@
+
+/* General */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar .nav-link {
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #0d6efd;
+}
+
+/* Hero Banner */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text Overlay */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    color: white;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px 0;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero-content h3 {
+    margin-top: 15px;
+}
+
+.hero-content p {
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+/* Footer */
+.footer {
+    background-color: #212529;
+    color: white;
+    padding: 25px 0;
+}
+
+.footer a {
+    color: #0dcaf0;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .hero {
+        height: 450px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content h3 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* Programme Page Header */
+.page-header {
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-header h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    font-size: 18px;
+    margin-bottom: 0;
+}
+
+/* Programme Table */
+.table th,
+.table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.table a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.table a:hover {
+    text-decoration: underline;
+}
+
+/* Competition Section */
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* Competition Table */
+.table th,
+.table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+/* Submit Button */
+.table .btn {
+    min-width: 85px;
+    transition: 0.3s;
+}
+
+.table .btn:hover {
+    transform: scale(1.05);
+}
+
+/* Registration Form */
+.form-label {
+    font-weight: bold;
+}
+
+.form-control,
+.form-select {
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.card .btn {
+    padding: 12px;
+    transition: 0.3s;
+}
+
+.card .btn:hover {
+    transform: translateY(-2px);
+}
